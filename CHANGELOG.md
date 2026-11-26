@@ -9,6 +9,9 @@
 - Logging via the `openweather-signalk` debug log only.
 - skunits update: missing values stay missing instead of 0, Beaufort conversions, additional units.
 
+### Feature
+- Plugin logo, shown in the App Store of the SignalK server (`signalk.appIcon`).
+
 ## [1.2]
 - Test added
 - Package updates
