@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.3]
+### Update
+- axios 1.22.0 (follow-redirects 1.16.3, security advisory GHSA-mrwp-f3q8-3g9p); `package-lock.json` in sync again - the SignalK Plugin CI failed on `npm ci`.
+
 ## [1.2.2]
 ### Fix
 - Restart no longer publishes the meta data of every path twice.
