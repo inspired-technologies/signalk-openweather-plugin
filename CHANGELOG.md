@@ -3,6 +3,8 @@
 ## [1.2.3]
 ### Update
 - axios 1.22.0 (follow-redirects 1.16.3, security advisory GHSA-mrwp-f3q8-3g9p); `package-lock.json` in sync again - the SignalK Plugin CI failed on `npm ci`.
+### Deploy
+- Release to NPM via npm trusted publishing (OIDC) on a push to `main` - no npm token, published with provenance.
 
 ## [1.2.2]
 ### Fix
