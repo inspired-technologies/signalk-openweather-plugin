@@ -43,11 +43,14 @@ jobs:
             echo "New version $name@$version"
           fi
 
-      - name: Install and test
+      # no package-lock.json: npm install resolves the newest versions within the package.json ranges like an
+      # App Store install - npm audit stops the release on a high advisory in the dependencies
+      - name: Install, audit and test
         if: steps.check.outputs.changed == 'true'
         run: |
           npm install -g npm@11
           npm install
+          npm audit --omit=dev --audit-level=high
           npm test
 
       - name: Publish Package
