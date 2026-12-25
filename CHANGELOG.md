@@ -2,9 +2,11 @@
 
 ## [1.2.3]
 ### Update
-- axios 1.22.0 (follow-redirects 1.16.3, security advisory GHSA-mrwp-f3q8-3g9p); `package-lock.json` in sync again - the SignalK Plugin CI failed on `npm ci`.
+- axios 1.22.0 or later (security advisories GHSA-6746-99mh-37fc, GHSA-26pv-57r2-4g6r; follow-redirects 1.16.3, GHSA-mrwp-f3q8-3g9p).
+- `package-lock.json` no longer in the repository - npm does not publish it, an install resolves the newest versions within the `package.json` ranges. The outdated lock failed the SignalK Plugin CI (`npm ci`) and kept axios 1.20.0 in the security alerts of the repository.
 ### Deploy
 - Release to NPM via npm trusted publishing (OIDC) on a push to `main` - no npm token, published with provenance.
+- The release stops on a high security advisory in the dependencies (`npm audit`).
 
 ## [1.2.2]
 ### Fix
